@@ -7,6 +7,11 @@ on:
     # Ночной интервал (раз в час)
     - cron: "7 22,23,0,1,2,3 * * *"
   workflow_dispatch:
+    inputs:
+      reason:
+        description: "Trigger reason (e.g. manual, grid_lost, end_date_expired)"
+        required: false
+        default: "manual"
 
 permissions:
   contents: write
@@ -32,13 +37,27 @@ jobs:
       - name: Install dependencies
         run: pip install dtek-blackout-client==0.2.1
 
+      - name: Inspect dtek_client options
+        run: |
+          python - <<'EOF'
+          import inspect
+          import dtek_client
+          from dtek_client import DtekClient
+
+          print("dtek_client file:", getattr(dtek_client, "__file__", "unknown"))
+          print("DtekClient.__init__:", inspect.signature(DtekClient.__init__))
+          print("DtekClient methods:", [m for m in dir(DtekClient) if not m.startswith("_")])
+          EOF
+
       - name: Fetch outage data
         env:
           DTEK_CITY: ${{ secrets.DTEK_CITY }}
           DTEK_STREET: ${{ secrets.DTEK_STREET }}
           DTEK_HOUSE: ${{ secrets.DTEK_HOUSE }}
+          TRIGGER_REASON: ${{ github.event.inputs.reason || 'schedule' }}
         run: |
           set -euo pipefail
+          echo "Trigger reason: $TRIGGER_REASON"
           for attempt in 1 2 3; do
             echo "Fetch attempt $attempt..."
             if python fetch.py; then
