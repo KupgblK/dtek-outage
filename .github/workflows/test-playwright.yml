@@ -1,0 +1,57 @@
+name: test-playwright
+
+on:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Install Playwright and Chromium
+        run: |
+          pip install --no-cache-dir playwright
+          playwright install chromium
+
+      - name: Open DTEK page in headless browser
+        run: |
+          python - <<'EOF'
+          from playwright.sync_api import sync_playwright
+
+          url = "https://www.dtek-oem.com.ua/ua/shutdowns"
+          with sync_playwright() as p:
+              browser = p.chromium.launch(headless=True)
+              context = browser.new_context(
+                  user_agent=(
+                      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                      "AppleWebKit/537.36 (KHTML, like Gecko) "
+                      "Chrome/131.0.0.0 Safari/537.36"
+                  ),
+                  locale="uk-UA",
+              )
+              page = context.new_page()
+              resp = page.goto(url, wait_until="domcontentloaded", timeout=30000)
+              page.wait_for_timeout(5000)
+
+              title = page.title()
+              body_text = (page.inner_text("body") or "").strip().replace("\n", " ")
+              status = resp.status if resp else None
+
+              print("HTTP status:", status)
+              print("Page title:", title)
+              print("Snippet:", body_text[:300])
+
+              waf_markers = [
+                  "just a moment",
+                  "attention required",
+                  "cloudflare",
+                  "waf",
+                  "ddos-guard",
+                  "verify you are human",
+              ]
+              lower = (title + " " + body_text).lower()
+              hit = [m for m in waf_markers if m in lower]
+              print("WAF markers found:", hit)
+              browser.close()
+          EOF
