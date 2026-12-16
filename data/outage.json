@@ -13,7 +13,7 @@
   },
   "show_cur_outage_param": true,
   "fetch": {
-    "at": "2026-12-16T22:38:11.362844+00:00",
+    "at": "2026-12-16T22:43:04.575727+00:00",
     "reason": "manual",
     "attempt_at": "2026-12-16T22:36:42.447835+00:00",
     "blocked_until": null,
