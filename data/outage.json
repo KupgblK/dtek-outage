@@ -12,13 +12,13 @@
   },
   "show_cur_outage_param": true,
   "fetch": {
-    "at": "2026-12-17T09:43:12.136370+00:00",
+    "at": "2026-12-17T09:48:11.984629+00:00",
     "reason": "manual",
     "attempt_at": "2026-12-17T09:43:12.136370+00:00",
     "blocked_until": null,
     "blocked_count": 0,
     "layer": 2,
-    "error": null,
-    "result": "ok"
+    "error": "min_gap",
+    "result": "skipped"
   }
 }
