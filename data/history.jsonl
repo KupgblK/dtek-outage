@@ -11,3 +11,4 @@
 {"site_updated": "18:50 16.12.2026", "groups": ["GPV6.1", "GPV6.2"], "outage": {"sub_type": "Аварійні ремонтні роботи", "start_date": "15:02 16.12.2026", "end_date": "22:11 16.12.2026", "outage_type": "2", "voluntarily": null}, "show_cur_outage_param": true}
 {"site_updated": "08:31 17.12.2026", "groups": ["GPV6.1", "GPV6.2"], "outage": {"sub_type": "", "start_date": "", "end_date": "", "outage_type": "", "voluntarily": null}, "show_cur_outage_param": true}
 {"site_updated": "11:33 17.12.2026", "groups": ["GPV1.1"], "outage": {"sub_type": "Стабілізаційне відключення (Згідно графіку погодинних відключень)", "start_date": "11:00 17.12.2026", "end_date": "18:30 17.12.2026", "outage_type": "2", "voluntarily": null}, "show_cur_outage_param": true}
+{"site_updated": "16:33 17.12.2026", "groups": ["GPV6.1", "GPV6.2"], "outage": {"sub_type": "", "start_date": "", "end_date": "", "outage_type": "", "voluntarily": null}, "show_cur_outage_param": true}
