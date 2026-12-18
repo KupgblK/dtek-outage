@@ -13,9 +13,9 @@
   },
   "show_cur_outage_param": true,
   "fetch": {
-    "at": "2026-12-18T10:22:18.545584+00:00",
+    "at": "2026-12-18T10:32:09.116028+00:00",
     "reason": "end_date_expired",
-    "attempt_at": "2026-12-18T10:22:18.545584+00:00",
+    "attempt_at": "2026-12-18T10:32:09.116028+00:00",
     "blocked_until": null,
     "blocked_count": 0,
     "layer": 2,
