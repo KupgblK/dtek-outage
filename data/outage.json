@@ -1,8 +1,7 @@
 {
-  "site_updated": "12:19 18.12.2026",
+  "site_updated": "16:21 18.12.2026",
   "groups": [
-    "GPV6.1",
-    "GPV6.2"
+    "GPV1.1"
   ],
   "outage": {
     "sub_type": "",
@@ -13,9 +12,9 @@
   },
   "show_cur_outage_param": true,
   "fetch": {
-    "at": "2026-12-18T10:32:09.116028+00:00",
-    "reason": "end_date_expired",
-    "attempt_at": "2026-12-18T10:32:09.116028+00:00",
+    "at": "2026-12-18T14:32:39.872349+00:00",
+    "reason": "periodic",
+    "attempt_at": "2026-12-18T14:32:39.872349+00:00",
     "blocked_until": null,
     "blocked_count": 0,
     "layer": 2,
