@@ -1,20 +1,21 @@
 {
-  "site_updated": "09:49 18.12.2026",
+  "site_updated": "11:49 18.12.2026",
   "groups": [
-    "GPV1.1"
+    "GPV6.1",
+    "GPV6.2"
   ],
   "outage": {
-    "sub_type": "Стабілізаційне відключення (Згідно графіку погодинних відключень)",
-    "start_date": "08:01 18.12.2026",
-    "end_date": "12:00 18.12.2026",
-    "outage_type": "2",
+    "sub_type": "",
+    "start_date": "",
+    "end_date": "",
+    "outage_type": "",
     "voluntarily": null
   },
   "show_cur_outage_param": true,
   "fetch": {
-    "at": "2026-12-18T08:01:07.680619+00:00",
-    "reason": "periodic",
-    "attempt_at": "2026-12-18T08:01:07.680619+00:00",
+    "at": "2026-12-18T10:03:37.857118+00:00",
+    "reason": "end_date_expired",
+    "attempt_at": "2026-12-18T10:03:37.857118+00:00",
     "blocked_until": null,
     "blocked_count": 0,
     "layer": 2,
