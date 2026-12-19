@@ -12,11 +12,11 @@
   },
   "show_cur_outage_param": true,
   "fetch": {
-    "at": "2026-12-18T21:59:05.094092+00:00",
+    "at": "2026-12-19T03:59:40.687876+00:00",
     "reason": "grid_lost",
-    "attempt_at": "2026-12-18T21:59:05.094092+00:00",
-    "blocked_until": "2026-12-19T03:59:05.094092+00:00",
-    "blocked_count": 2,
+    "attempt_at": "2026-12-19T03:59:40.687876+00:00",
+    "blocked_until": "2026-12-19T15:59:40.687876+00:00",
+    "blocked_count": 3,
     "layer": 2,
     "error": "blocked",
     "result": "blocked"
