@@ -46,13 +46,13 @@
   ],
   "fact_updated": "20.12.2026 17:52",
   "fetch": {
-    "at": "2026-12-20T20:25:29.727680+00:00",
-    "reason": "force",
+    "at": "2026-12-20T20:28:31.401890+00:00",
+    "reason": "periodic",
     "attempt_at": "2026-12-20T20:25:29.727680+00:00",
     "blocked_until": null,
     "blocked_count": 0,
     "layer": "browser",
-    "error": null,
-    "result": "ok"
+    "error": "min_gap",
+    "result": "skipped"
   }
 }
