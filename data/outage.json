@@ -1,5 +1,5 @@
 {
-  "site_updated": "22:17 20.12.2026",
+  "site_updated": "05:47 21.12.2026",
   "groups": [
     "GPV1.1"
   ],
@@ -15,7 +15,7 @@
     {
       "group": "GPV1.1",
       "days": {
-        "2026-12-20": [
+        "2026-12-21": [
           "yes",
           "yes",
           "yes",
@@ -25,34 +25,34 @@
           "yes",
           "yes",
           "yes",
+          "second",
+          "no",
+          "no",
+          "no",
+          "first",
           "yes",
           "yes",
           "yes",
           "yes",
           "yes",
           "yes",
-          "yes",
-          "yes",
-          "yes",
-          "yes",
-          "yes",
-          "yes",
-          "yes",
-          "yes",
-          "yes"
+          "no",
+          "no",
+          "no",
+          "no"
         ]
       }
     }
   ],
-  "fact_updated": "20.12.2026 17:52",
+  "fact_updated": "21.12.2026 05:20",
   "fetch": {
-    "at": "2026-12-20T20:28:31.401890+00:00",
+    "at": "2026-12-21T04:00:31.900704+00:00",
     "reason": "periodic",
-    "attempt_at": "2026-12-20T20:25:29.727680+00:00",
+    "attempt_at": "2026-12-21T04:00:31.900704+00:00",
     "blocked_until": null,
     "blocked_count": 0,
     "layer": "browser",
-    "error": "min_gap",
-    "result": "skipped"
+    "error": null,
+    "result": "ok"
   }
 }
