@@ -1,5 +1,5 @@
 {
-  "site_updated": "13:49 23.12.2026",
+  "site_updated": "17:46 23.12.2026",
   "groups": [
     "GPV1.1"
   ],
@@ -44,11 +44,11 @@
       }
     }
   ],
-  "fact_updated": "23.12.2026 09:34",
+  "fact_updated": "23.12.2026 16:46",
   "fetch": {
-    "at": "2026-12-23T12:01:08.892382+00:00",
+    "at": "2026-12-23T16:01:53.053992+00:00",
     "reason": "periodic",
-    "attempt_at": "2026-12-23T12:01:08.892382+00:00",
+    "attempt_at": "2026-12-23T16:01:53.053992+00:00",
     "blocked_until": null,
     "blocked_count": 0,
     "layer": "browser",
