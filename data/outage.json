@@ -1,13 +1,13 @@
 {
-  "site_updated": "05:01 27.12.2026",
+  "site_updated": "05:17 27.12.2026",
   "groups": [
     "GPV1.1"
   ],
   "outage": {
-    "sub_type": "",
-    "start_date": "",
-    "end_date": "",
-    "outage_type": "",
+    "sub_type": "Аварійні ремонтні роботи",
+    "start_date": "04:57 27.12.2026",
+    "end_date": "16:57 27.12.2026",
+    "outage_type": "2",
     "voluntarily": null
   },
   "show_cur_outage_param": true,
@@ -46,9 +46,9 @@
   ],
   "fact_updated": "26.12.2026 21:18",
   "fetch": {
-    "at": "2026-12-27T03:09:38.511304+00:00",
+    "at": "2026-12-27T03:24:40.744224+00:00",
     "reason": "grid_lost",
-    "attempt_at": "2026-12-27T03:09:38.511304+00:00",
+    "attempt_at": "2026-12-27T03:24:40.744224+00:00",
     "blocked_until": null,
     "blocked_count": 0,
     "layer": "browser",
