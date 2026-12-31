@@ -46,11 +46,11 @@
   ],
   "fact_updated": "29.12.2026 16:44",
   "fetch": {
-    "at": "2026-12-30T16:34:56.997894+00:00",
+    "at": "2026-12-31T04:00:26.645954+00:00",
     "reason": "periodic",
-    "attempt_at": "2026-12-30T16:34:56.997894+00:00",
-    "blocked_until": "2026-12-30T22:34:56.997894+00:00",
-    "blocked_count": 6,
+    "attempt_at": "2026-12-31T04:00:26.645954+00:00",
+    "blocked_until": "2026-12-31T10:00:26.645954+00:00",
+    "blocked_count": 7,
     "layer": "browser",
     "error": "blocked",
     "result": "blocked"
